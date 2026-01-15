@@ -147,6 +147,20 @@
     margin-bottom: 0px;
    
 }
+#Experience-badge{
+    padding: 45px 42px;
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-left: -100px;
+    margin-top: -100px;
+}
+#Experience-year{
+    font-size: 4rem;
+    font-weight: 700;
+}
+#featured-architect img{
+ width: 100%;
+}
  /*some facts related styles*/
  .facts-container {
      display: grid;
@@ -201,7 +215,9 @@
  @media screen and (max-width:576px) {
 
      .navbar,
-     .nav-link .teams {
+     .nav-link
+     .feature,
+     .teams {
          flex-direction: column;
      }
 
@@ -226,6 +242,10 @@
      .our-features {
          margin-left: 20px;
      }
+     #Experience-badge{
+        margin-top: 20px;
+        margin-left: 20px;
+     }
  }
 
  /* sponsors related styles*/
@@ -233,7 +253,7 @@
  /*medium size device*/
 
  @media screen and (min-width: 576px) and (max-width:992px) {
-     .teams {
+     .teams .features{
          flex-direction: column;
      }
 
